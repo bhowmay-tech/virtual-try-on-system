@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { recommendSize } from '../src/engine.mjs';
+test('recommends appropriate apparel size', () => { assert.equal(recommendSize({ heightCm: 178, chestCm: 98 }).size, 'M'); assert.equal(recommendSize({ heightCm: 185, chestCm: 108 }).size, 'XL'); });

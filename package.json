@@ -1,0 +1,17 @@
+{
+  "name": "virtual-try-on-system",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Interactive canvas try-on studio with garment color-tinting, fit sizing math, transform controls, and PNG export.",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT",
+  "author": "Gagan Sai Sarva Bhowma <bhowma.y@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bhowmay-tech/virtual-try-on-system.git"
+  }
+}
